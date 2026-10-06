@@ -14,6 +14,16 @@ I build Python-first AI systems, computer vision tools, cyber-physical experimen
 
 ---
 
+## Recruiter Snapshot
+
+| Signal | Evidence |
+| --- | --- |
+| Primary fit | AI/ML engineering, Python development, applied ML systems |
+| Strongest proof | E-challan fraud detection, SCADA anomaly detection, GestureX computer vision |
+| Backend / app delivery | FastAPI, React, Next.js, Firebase, Docker-backed project work |
+| Research direction | Cyber-physical systems, explainable fraud detection, AI + IoT experiments |
+| Interview prep | Python DSA repository covering core data structures and algorithms |
+
 ## About Me
 
 I am an M.Tech Artificial Intelligence and Machine Learning student focused on applied AI engineering, Python development, and research-driven project building. My work spans fraud detection, cyber-physical anomaly detection, computer vision interaction systems, academic workflow platforms, and AI-powered web applications.
@@ -46,6 +56,14 @@ I care about building systems that are explainable, useful, and organized enough
 - Production-ready AI applications with FastAPI, React, Next.js, Docker, and Firebase.
 - AI + IoT and cyber-physical system experiments.
 
+## What To Review First
+
+1. **Applied ML / security:** E-Challan Fraud Detection.
+2. **Research + ML systems:** Physics-Aware SCADA Digital Twin.
+3. **Computer vision:** GestureX / Computer Vision Project.
+4. **Full-stack engineering:** Research Paper Management Platform and Portfolio.
+5. **Python fundamentals:** DSA by Python.
+
 ## Featured Projects
 
 ### [E-Challan Fraud Detection](https://github.com/aaryaninvincible/Echallan-Fraud-Detection)
@@ -54,7 +72,7 @@ Multimodal fraud detection system for suspicious traffic challan messages, URLs,
 
 - **Problem:** Helps identify phishing-style e-challan scams and suspicious payment flows.
 - **Tech:** Python, FastAPI, scikit-learn, XGBoost, SHAP, PDF parsing, OCR/QR tooling, React, Tailwind CSS.
-- **Highlights:** Text, URL, PDF, APK, and QR analysis; explainable risk scoring; admin/reporting workflows.
+- **Highlights:** Text, URL, PDF, APK, and QR analysis; explainable risk scoring; admin/reporting workflows; checked-in fused model metrics report F1 0.907 and ROC AUC 0.963.
 
 ### [Physics-Aware SCADA Digital Twin](https://github.com/aaryaninvincible/physics-aware-scada-digital-twin)
 
@@ -62,7 +80,7 @@ Cyber-physical anomaly detection framework combining process constraints with ML
 
 - **Problem:** Detects anomalies and cyber-physical attack patterns in industrial telemetry.
 - **Tech:** Python, PyTorch, scikit-learn, FastAPI, Docker, Matplotlib, Seaborn.
-- **Highlights:** Physics twin rules, ML scoring, REST API, dashboard, benchmark scripts, and research paper assets.
+- **Highlights:** Physics twin rules, ML scoring, REST API, dashboard, benchmark scripts, and research paper assets; checked-in hybrid benchmark summary reports 92.88% F1 on `paper/metrics_summary.json`.
 
 ### [Portfolio](https://github.com/aaryaninvincible/Portfolio)
 
